@@ -12,6 +12,8 @@ Wonder who unfollowed you on GitHub? GitHub unfollower tracer is a program that 
 ## Users who unfollowed you || 取关列表
 | GitHub Account                                          | Avatar                                                                                                                       | Remark   |
 |---------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|----------|
+| [shinobi-coder701](https://github.com/shinobi-coder701) | <a href="https://github.com/shinobi-coder701"><img src="https://github.com/shinobi-coder701.png" width=75px height=75px></a> |          |
+| [Git-FED](https://github.com/Git-FED)                   | <a href="https://github.com/Git-FED"><img src="https://github.com/Git-FED.png" width=75px height=75px></a>                   |          |
 | [buildlabs-io](https://github.com/buildlabs-io)         | <a href="https://github.com/buildlabs-io"><img src="https://github.com/buildlabs-io.png" width=75px height=75px></a>         |          |
 | [0vm](https://github.com/0vm)                           | <a href="https://github.com/0vm"><img src="https://github.com/0vm.png" width=75px height=75px></a>                           |          |
 | [GAYd0N](https://github.com/GAYd0N)                     | <a href="https://github.com/GAYd0N"><img src="https://github.com/GAYd0N.png" width=75px height=75px></a>                     |          |
