@@ -1,6 +1,5 @@
 | GitHub Account                                                | Avatar                                                                                                                             | Remark   |
 |---------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|----------|
-| [S4IL21](https://github.com/S4IL21)                           | <a href="https://github.com/S4IL21"><img src="https://github.com/S4IL21.png" width=75px height=75px></a>                           |          |
 | [standardgalactic](https://github.com/standardgalactic)       | <a href="https://github.com/standardgalactic"><img src="https://github.com/standardgalactic.png" width=75px height=75px></a>       |          |
 | [xiaohuangbo](https://github.com/xiaohuangbo)                 | <a href="https://github.com/xiaohuangbo"><img src="https://github.com/xiaohuangbo.png" width=75px height=75px></a>                 |          |
 | [andreyruvi](https://github.com/andreyruvi)                   | <a href="https://github.com/andreyruvi"><img src="https://github.com/andreyruvi.png" width=75px height=75px></a>                   |          |
